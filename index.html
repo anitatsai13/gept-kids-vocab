@@ -3,26 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
 <title>GEPT Kids 英文單字練習 & 錯題特訓（第 1~16 頁・577 字）</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
-    --primary: #4F46E5;
-    --primary-light: #818CF8;
-    --primary-bg: #EEF2FF;
-    --danger: #EF4444;
-    --danger-bg: #FEF2F2;
-    --success: #10B981;
-    --success-bg: #ECFDF5;
-    --warning: #F59E0B;
-    --warning-bg: #FFFBEB;
-    --bg: #F8FAFC;
-    --card: #FFFFFF;
-    --text: #1E293B;
-    --text-muted: #64748B;
-    --border: #E2E8F0;
-    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.04);
+    color-scheme: dark;
+    --primary: #818CF8;
+    --primary-light: #A5B4FC;
+    --primary-bg: #1E293B;
+    --danger: #F87171;
+    --danger-bg: #36171D;
+    --success: #34D399;
+    --success-bg: #0E2E20;
+    --warning: #FBBF24;
+    --warning-bg: #33260B;
+    --bg: #0F172A;
+    --card: #1E293B;
+    --text: #F1F5F9;
+    --text-muted: #94A3B8;
+    --border: #334155;
+    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.35), 0 8px 10px -6px rgba(0, 0, 0, 0.25);
     --radius: 18px;
   }
 
@@ -591,6 +593,10 @@
     40%,80% { transform: translateX(6px); }
   }
   .shake { animation: shake 0.4s ease; }
+  .btn-outline, select, input { background: #253349 !important; color: var(--text) !important; border-color: var(--border) !important; }
+  .btn-outline:hover { background: #334155 !important; }
+  .today-pill { background: #36171d !important; color: #f87171 !important; border-color: #7f1d1d !important; }
+  .option-btn, .quiz-card, .word-card { background: var(--card) !important; color: var(--text) !important; }
 </style>
 </head>
 <body>
