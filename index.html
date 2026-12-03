@@ -17,20 +17,20 @@
 
   :root {
     color-scheme: dark;
-    --primary: #5EEAD4;
-    --primary-light: #99F6E4;
-    --primary-bg: #14161B;
-    --danger: #F87171;
-    --danger-bg: #36171D;
-    --success: #4ADE80;
-    --success-bg: #0E2E20;
-    --warning: #FBBF24;
-    --warning-bg: #33260B;
-    --bg: #0F1115;
-    --card: #1A1D24;
-    --text: #F4F5F7;
-    --text-muted: #9CA3AF;
-    --border: rgba(255, 255, 255, 0.10);
+    --primary: #205bd8;
+    --primary-light: #93c5fd;
+    --primary-bg: #162640;
+    --danger: #f87171;
+    --danger-bg: rgba(174, 67, 53, 0.20);
+    --success: #4ade80;
+    --success-bg: rgba(32, 91, 216, 0.20);
+    --warning: #f3db70;
+    --warning-bg: rgba(243, 219, 112, 0.14);
+    --bg: #111a2b;
+    --card: #1e293b;
+    --text: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border: #334155;
     --shadow: none;
     --radius: 24px;
   }
@@ -601,16 +601,17 @@
     40%,80% { transform: translateX(6px); }
   }
   .shake { animation: shake 0.4s ease; }
-  header { background: #14161B !important; color: var(--text) !important; border-bottom: 1px solid var(--border) !important; box-shadow: none !important; }
-  .btn-outline, select, input, .chip, .tab, .tab-btn, .option-btn { background: rgba(255, 255, 255, 0.05) !important; color: var(--text) !important; border: 1.5px solid rgba(255, 255, 255, 0.14) !important; border-radius: 12px !important; font-weight: 500 !important; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
-  .btn-outline:hover, .chip:hover, .tab-btn:hover, .option-btn:hover { background: rgba(255, 255, 255, 0.10) !important; border-color: rgba(94, 234, 212, 0.42) !important; }
-  .today-pill { background: #36171d !important; color: #f87171 !important; border-color: #7f1d1d !important; }
-  .chip.active, .tab.active, .tab-btn.active, .btn-primary { background: rgba(94, 234, 212, 0.20) !important; color: #F0FDFA !important; border: 1.5px solid rgba(94, 234, 212, 0.58) !important; font-weight: 600 !important; box-shadow: 0 4px 16px rgba(94, 234, 212, 0.10) !important; }
-  .btn-danger { background: rgba(248, 113, 113, 0.20) !important; color: #FECACA !important; border: 1.5px solid rgba(248, 113, 113, 0.55) !important; border-radius: 9999px !important; font-weight: 600 !important; }
-  .btn-success { background: rgba(74, 222, 128, 0.20) !important; color: #DCFCE7 !important; border: 1.5px solid rgba(74, 222, 128, 0.55) !important; border-radius: 9999px !important; font-weight: 600 !important; }
-  .btn-primary { border-radius: 9999px !important; }
-  .chip.active small { color: rgba(240, 253, 250, 0.88) !important; }
-  .card-face, .card-face-back, .quiz-box, .quiz-card, .word-card { background: linear-gradient(180deg, rgba(94, 234, 212, 0.13) 0%, rgba(255, 255, 255, 0.04) 28%, rgba(26, 29, 36, 0.88) 68%, rgba(15, 17, 21, 0.96) 100%) !important; color: var(--text) !important; border: 1.5px solid rgba(255, 255, 255, 0.12) !important; border-radius: 24px !important; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: inset 0 1px 0 rgba(204, 251, 241, 0.22), 0 18px 40px rgba(0, 0, 0, 0.35) !important; }
+  header { background: #162640 !important; color: var(--text) !important; border-bottom: 1px solid #2b3d5c !important; box-shadow: none !important; }
+  .btn-outline, select, input, .chip, .tab, .tab-btn, .option-btn { background: #1e293b !important; color: var(--text) !important; border: 1px solid #334155 !important; border-radius: 10px !important; font-weight: 500 !important; }
+  .option-btn { background: #162032 !important; }
+  .btn-outline:hover, .chip:hover, .tab-btn:hover, .option-btn:hover { background: #283548 !important; border-color: #205bd8 !important; }
+  .today-pill { background: rgba(243, 219, 112, 0.18) !important; color: #f3db70 !important; border-color: rgba(243, 219, 112, 0.45) !important; }
+  .chip.active, .tab.active, .tab-btn.active, .btn-primary { background: #205bd8 !important; color: #ffffff !important; border: 1px solid #205bd8 !important; font-weight: 600 !important; box-shadow: 0 6px 16px rgba(32, 91, 216, 0.30) !important; }
+  .btn-danger { background: rgba(174, 67, 53, 0.22) !important; color: #fca5a5 !important; border: 1px solid #ef4444 !important; border-radius: 999px !important; font-weight: 600 !important; }
+  .btn-success { background: #d7ecdf !important; color: #14223d !important; border: 1px solid #a7d7bc !important; border-radius: 999px !important; font-weight: 600 !important; }
+  .btn-primary { border-radius: 999px !important; }
+  .chip.active small { color: rgba(255, 255, 255, 0.88) !important; }
+  .card-face, .card-face-back, .quiz-box, .quiz-card, .word-card { background: #1e293b !important; color: var(--text) !important; border: 1px solid #334155 !important; border-top: 4px solid #205bd8 !important; border-radius: 18px !important; box-shadow: 0 14px 28px rgba(10, 18, 34, 0.32) !important; }
   .word-item { background: var(--card) !important; color: var(--text) !important; border: 1px solid var(--border) !important; border-radius: 16px !important; }
   .word-item.is-wrong { background: #36171d !important; border-color: #7f1d1d !important; }
   .wrong-pill { background: #36171d !important; color: #fca5a5 !important; }
