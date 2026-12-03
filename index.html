@@ -4,8 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#4f46e5">
+<meta name="theme-color" content="#142420">
 <title>GEPT Kids 英文單字練習 & 錯題特訓（第 1~16 頁・577 字）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <script>if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}</script>
@@ -14,28 +17,29 @@
 
   :root {
     color-scheme: dark;
-    --primary: #818CF8;
-    --primary-light: #A5B4FC;
-    --primary-bg: #1E293B;
+    --primary: #5EEAD4;
+    --primary-light: #99F6E4;
+    --primary-bg: #142420;
     --danger: #F87171;
     --danger-bg: #36171D;
-    --success: #34D399;
+    --success: #4ADE80;
     --success-bg: #0E2E20;
     --warning: #FBBF24;
     --warning-bg: #33260B;
-    --bg: #0F172A;
-    --card: #1E293B;
-    --text: #F1F5F9;
-    --text-muted: #94A3B8;
-    --border: #334155;
-    --shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.35), 0 8px 10px -6px rgba(0, 0, 0, 0.25);
-    --radius: 18px;
+    --bg: #0E1816;
+    --card: #1B302B;
+    --text: #F0FDFA;
+    --text-muted: #99D5C9;
+    --border: rgba(94, 234, 212, 0.20);
+    --shadow: none;
+    --radius: 24px;
   }
 
   body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-family: "Plus Jakarta Sans", "Noto Sans TC", -apple-system, BlinkMacSystemFont, sans-serif;
     background: var(--bg);
     color: var(--text);
+    letter-spacing: -0.01em;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -597,19 +601,23 @@
     40%,80% { transform: translateX(6px); }
   }
   .shake { animation: shake 0.4s ease; }
-  .btn-outline, select, input { background: #253349 !important; color: var(--text) !important; border-color: var(--border) !important; }
-  .btn-outline:hover { background: #334155 !important; }
+  header { background: #142420 !important; color: var(--text) !important; border-bottom: 1px solid var(--border) !important; }
+  .btn-outline, select, input, .chip, .tab, .tab-btn, .option-btn { background: rgba(94, 234, 212, 0.09) !important; color: var(--text) !important; border: 1.5px solid rgba(94, 234, 212, 0.24) !important; border-radius: 12px !important; font-weight: 500 !important; backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+  .btn-outline:hover, .chip:hover, .tab-btn:hover, .option-btn:hover { background: rgba(94, 234, 212, 0.18) !important; border-color: rgba(153, 246, 228, 0.48) !important; }
   .today-pill { background: #36171d !important; color: #f87171 !important; border-color: #7f1d1d !important; }
-  .chip { background: #253349 !important; color: var(--text) !important; border-color: var(--border) !important; }
-  .chip.active { background: var(--primary) !important; color: #ffffff !important; border-color: var(--primary) !important; }
-  .chip.active small { color: rgba(255, 255, 255, 0.88) !important; }
-  .option-btn, .quiz-card, .word-card, .word-item { background: var(--card) !important; color: var(--text) !important; }
+  .chip.active, .tab.active, .tab-btn.active, .btn-primary { background: rgba(94, 234, 212, 0.24) !important; color: #F0FDFA !important; border: 1.5px solid rgba(153, 246, 228, 0.68) !important; font-weight: 600 !important; box-shadow: 0 4px 16px rgba(94, 234, 212, 0.14) !important; }
+  .btn-danger { background: rgba(248, 113, 113, 0.20) !important; color: #FECACA !important; border: 1.5px solid rgba(248, 113, 113, 0.55) !important; border-radius: 9999px !important; font-weight: 600 !important; }
+  .btn-success { background: rgba(74, 222, 128, 0.20) !important; color: #DCFCE7 !important; border: 1.5px solid rgba(74, 222, 128, 0.55) !important; border-radius: 9999px !important; font-weight: 600 !important; }
+  .btn-primary { border-radius: 9999px !important; }
+  .chip.active small { color: rgba(240, 253, 250, 0.88) !important; }
+  .card-face, .card-face-back, .quiz-box, .quiz-card, .word-card { background: linear-gradient(180deg, rgba(94, 234, 212, 0.22) 0%, rgba(20, 184, 166, 0.12) 34%, rgba(27, 48, 43, 0.84) 72%, rgba(20, 36, 32, 0.96) 100%) !important; color: var(--text) !important; border: 1.5px solid rgba(94, 234, 212, 0.24) !important; border-radius: 24px !important; backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); box-shadow: inset 0 1px 0 rgba(204, 251, 241, 0.26), 0 18px 40px rgba(0, 0, 0, 0.35) !important; }
+  .word-item { background: var(--card) !important; color: var(--text) !important; border: 1px solid var(--border) !important; border-radius: 16px !important; }
   .word-item.is-wrong { background: #36171d !important; border-color: #7f1d1d !important; }
   .wrong-pill { background: #36171d !important; color: #fca5a5 !important; }
   .wrong-hub-banner { background: linear-gradient(135deg, #36171d, #4c1d24) !important; border-color: #7f1d1d !important; }
   .wrong-hub-info h3, .wrong-hub-info p { color: #fecaca !important; }
-  .option-btn.correct, .feedback.correct { background: #0e2e20 !important; color: #4ade80 !important; border-color: #1e6b47 !important; }
-  .option-btn.wrong, .feedback.wrong { background: #36171d !important; color: #fca5a5 !important; border-color: #7f1d1d !important; }
+  .option-btn.correct, .feedback.correct { background: rgba(74, 222, 128, 0.16) !important; color: #4ade80 !important; border-color: rgba(74, 222, 128, 0.48) !important; }
+  .option-btn.wrong, .feedback.wrong { background: rgba(248, 113, 113, 0.16) !important; color: #fca5a5 !important; border-color: rgba(248, 113, 113, 0.48) !important; }
 </style>
 </head>
 <body>
